@@ -1,6 +1,12 @@
 name: Refresh profile dashboard
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/refresh_dashboard.py'
+      - 'scripts/refresh_avatars.py'
+      - '.github/workflows/refresh-dashboard.yml'
   schedule:
     - cron: '43 5 * * *'
 permissions:
@@ -14,11 +20,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Validate refresh helpers
+        run: python3 -m unittest discover -s tests -v
       - name: Refresh public contribution data
         continue-on-error: true
         run: python3 scripts/refresh_dashboard.py
       - name: Refresh Discord avatar cache
         run: python3 scripts/refresh_avatars.py
+      - name: Check updated assets
+        run: python3 scripts/check_profile.py
       - name: Commit updated dashboard images
         run: |
           git add assets/dashboard-dark.svg assets/dashboard-light.svg assets/avatars README.md

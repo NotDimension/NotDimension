@@ -12,13 +12,15 @@ def calculate(payload, today):
     days = {}
     for item in payload["contributions"]:
         day = date.fromisoformat(item["date"])
-        count = int(item["count"])
+        count = item["count"]
+        if type(count) is not int or count < 0:
+            raise ValueError("Invalid contribution count")
         if today - timedelta(days=364) <= day <= today and count >= 0:
             days[day] = count
-    if not days or not any(days.values()):
+    if not days:
         raise ValueError("Contribution data is empty; retaining previous dashboard")
-    if max(days) < today - timedelta(days=2):
-        raise ValueError("Contribution data is stale; retaining previous dashboard")
+    if len(days) != 365:
+        raise ValueError("Incomplete contribution calendar; retaining previous dashboard")
     total = sum(days.values())
     longest = run = 0
     previous = None
@@ -57,7 +59,9 @@ def render_heatmap(svg, payload, today, mode):
         day = start + timedelta(days=i)
         if day < today - timedelta(days=364):
             continue
-        count = max(0, counts.get(day, 0))
+        count = counts.get(day)
+        if count is None:
+            continue
         level = 0 if count == 0 else 1 if count < 4 else 2 if count < 8 else 3 if count < 16 else 4
         x = 46 + (i // 7) * 19
         y = 542 + (i % 7) * 15
@@ -73,9 +77,10 @@ def main():
     req = Request(URL, headers={"Accept": "application/json", "User-Agent": "NotDimension-profile-dashboard"})
     with urlopen(req, timeout=25) as response:
         payload = json.load(response)
-    values = calculate(payload, datetime.now(timezone.utc).date())
+    today = datetime.now(timezone.utc).date()
+    values = calculate(payload, today)
     files = [ROOT / "assets" / f"dashboard-{mode}.svg" for mode in ("dark", "light")]
-    rendered = [(p, render_heatmap(render(p.read_text(encoding="utf-8"), values), payload, datetime.now(timezone.utc).date(), "dark" if p.stem.endswith("dark") else "light")) for p in files]
+    rendered = [(p, render_heatmap(render(p.read_text(encoding="utf-8"), values), payload, today, "dark" if p.stem.endswith("dark") else "light")) for p in files]
     for p, svg in rendered:
         p.write_text(svg, encoding="utf-8")
     print(values)

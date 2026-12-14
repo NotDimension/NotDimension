@@ -1,0 +1,32 @@
+# Profile tooling
+
+This repository includes a small set of standard library Python tools that maintain the profile artwork without a hosted application.
+
+## Local asset validation
+
+`scripts/check_profile.py` checks Markdown and HTML image references, resolves repository-local and matching raw GitHub URLs, rejects path traversal, parses SVG documents and validates embedded base64 image data. It does not verify external URLs, browser rendering or the visual quality of an SVG.
+
+Run with Python 3.10 or newer:
+
+```bash
+python scripts/check_profile.py
+python -m unittest discover -s tests -v
+```
+
+To check another local README at a repository root:
+
+```bash
+python scripts/check_profile.py --root /path/to/repo --repository owner/repo --branch main
+```
+
+## Contribution dashboard
+
+The refresh script requests the public 365 day contribution calendar, validates its dates and counts, calculates total and streak statistics, and renders matching light and dark SVG heatmaps. Incomplete data is rejected rather than filling absent dates with fabricated zero counts. The previous dashboard is retained on failure. The initial snapshot remains labelled until a successful refresh.
+
+## Discord avatars
+
+The avatar refresh script requests public images using the configured user IDs, checks the response size and image signature, embeds the image into a local SVG and keeps the last cached image or placeholder when requests fail.
+
+## Automation
+
+The validation workflow runs the unit tests and checks README image references. The refresh workflow runs on a schedule, on relevant script changes and by manual dispatch. It updates only the dashboard, cached avatars and their README references. The workflow uses repository-scoped write permissions to commit generated assets.

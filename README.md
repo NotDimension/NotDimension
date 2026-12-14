@@ -6,7 +6,7 @@
 
 <p align="center">
 <a href="https://notdimension.xyz"><img src="https://img.shields.io/badge/PORTFOLIO-ECB935?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=252525" alt="PORTFOLIO"></a>
-<a href="https://notdimension.xyz/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="CONTACT"></a>
+<a href="https://notdimension.xyz/#/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="CONTACT"></a>
 <a href="https://discord.com/users/753556348784083024"><img src="https://img.shields.io/badge/DISCORD-303030?style=for-the-badge&amp;logo=discord&amp;logoColor=ECB935" alt="DISCORD"></a>
 <a href="https://www.youtube.com/@NotDimension"><img src="https://img.shields.io/badge/YOUTUBE-303030?style=for-the-badge&amp;logo=youtube&amp;logoColor=ECB935" alt="YOUTUBE"></a>
 <a href="https://www.twitch.tv/notdimension_"><img src="https://img.shields.io/badge/TWITCH-303030?style=for-the-badge&amp;logo=twitch&amp;logoColor=ECB935" alt="TWITCH"></a>
@@ -102,6 +102,18 @@ Dedicated routes for rules, quotas, tickets, punishments, commands, responsibili
 </td>
 </tr>
 </table>
+
+<br>
+
+## Engineering and documentation
+
+Explore the implementation, setup instructions and verification workflows for my public projects.
+
+| Project | Technical documentation | Verification |
+| :--- | :--- | :--- |
+| Personal portfolio | [Architecture and setup](https://github.com/NotDimension/NotDimension.github.io#architecture) | [![Portfolio CI](https://github.com/NotDimension/NotDimension.github.io/actions/workflows/test.yml/badge.svg)](https://github.com/NotDimension/NotDimension.github.io/actions/workflows/test.yml) |
+| Staff Handbook | [Architecture and maintenance](https://github.com/NotDimension/staff-handbook#architecture) | [![Handbook CI](https://github.com/NotDimension/staff-handbook/actions/workflows/validate.yml/badge.svg)](https://github.com/NotDimension/staff-handbook/actions/workflows/validate.yml) |
+| Profile automation | [Asset validation and activity data](./docs/profile-tooling.md) | [![Profile CI](https://github.com/NotDimension/NotDimension/actions/workflows/validate.yml/badge.svg)](https://github.com/NotDimension/NotDimension/actions/workflows/validate.yml) |
 
 <br>
 
@@ -247,7 +259,7 @@ Music shuffle, animated entry, particles and responsive wallpaper.
 <br><br>
 <a href="https://notdimension.github.io/fear-portfolio/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
-<td width="50%" valign="top"><a href="https://notdimension.xyz/portfolios"><img src="./assets/project-gallery.svg" width="350" alt="Full portfolio gallery"></a><br><br>Explore more client work, portfolio reviews and community experience.<br><br><a href="https://notdimension.xyz/portfolios"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Full collection</b></a></td>
+<td width="50%" valign="top"><a href="https://notdimension.xyz/#/portfolios"><img src="./assets/project-gallery.svg" width="350" alt="Full portfolio gallery"></a><br><br>Explore more client work, portfolio reviews and community experience.<br><br><a href="https://notdimension.xyz/#/portfolios"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Full collection</b></a></td>
 </tr>
 </table>
 
@@ -265,7 +277,7 @@ Alongside development, I work on Minecraft server configuration, staff training,
 
 <p align="center">
 <a href="https://notdimension.xyz"><img src="https://img.shields.io/badge/PORTFOLIO-ECB935?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=252525" alt="PORTFOLIO"></a>
-<a href="https://notdimension.xyz/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="CONTACT"></a>
+<a href="https://notdimension.xyz/#/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="CONTACT"></a>
 <a href="https://discord.com/users/753556348784083024"><img src="https://img.shields.io/badge/DISCORD-303030?style=for-the-badge&amp;logo=discord&amp;logoColor=ECB935" alt="DISCORD"></a>
 <a href="https://www.youtube.com/@NotDimension"><img src="https://img.shields.io/badge/YOUTUBE-303030?style=for-the-badge&amp;logo=youtube&amp;logoColor=ECB935" alt="YOUTUBE"></a>
 <a href="https://www.twitch.tv/notdimension_"><img src="https://img.shields.io/badge/TWITCH-303030?style=for-the-badge&amp;logo=twitch&amp;logoColor=ECB935" alt="TWITCH"></a>
