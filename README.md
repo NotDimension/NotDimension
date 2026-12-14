@@ -5,10 +5,19 @@
 </picture>
 
 <p align="center">
-<a href="https://notdimension.xyz"><img src="https://img.shields.io/badge/PORTFOLIO-ECB935?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=252525" alt="Portfolio"></a>
-<a href="https://notdimension.xyz/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="Contact"></a>
-<a href="https://www.twitch.tv/notdimension_"><img src="https://img.shields.io/badge/TWITCH-303030?style=for-the-badge&amp;logo=twitch&amp;logoColor=ECB935" alt="Twitch"></a>
-<a href="https://www.tiktok.com/@not_dimension"><img src="https://img.shields.io/badge/TIKTOK-303030?style=for-the-badge&amp;logo=tiktok&amp;logoColor=ECB935" alt="TikTok"></a>
+<a href="https://notdimension.xyz"><img src="https://img.shields.io/badge/PORTFOLIO-ECB935?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=252525" alt="PORTFOLIO"></a>
+<a href="https://notdimension.xyz/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="CONTACT"></a>
+<a href="https://discord.com/users/753556348784083024"><img src="https://img.shields.io/badge/DISCORD-303030?style=for-the-badge&amp;logo=discord&amp;logoColor=ECB935" alt="DISCORD"></a>
+<a href="https://www.youtube.com/@NotDimension"><img src="https://img.shields.io/badge/YOUTUBE-303030?style=for-the-badge&amp;logo=youtube&amp;logoColor=ECB935" alt="YOUTUBE"></a>
+<a href="https://www.twitch.tv/notdimension_"><img src="https://img.shields.io/badge/TWITCH-303030?style=for-the-badge&amp;logo=twitch&amp;logoColor=ECB935" alt="TWITCH"></a>
+<a href="https://www.tiktok.com/@not_dimension"><img src="https://img.shields.io/badge/TIKTOK-303030?style=for-the-badge&amp;logo=tiktok&amp;logoColor=ECB935" alt="TIKTOK"></a>
+<br>
+<a href="https://open.spotify.com/user/31z2sjm4nmep3ecjeibav25czjsa"><img src="https://img.shields.io/badge/SPOTIFY-303030?style=for-the-badge&amp;logo=spotify&amp;logoColor=ECB935" alt="SPOTIFY"></a>
+<a href="https://steamcommunity.com/id/notdimension"><img src="https://img.shields.io/badge/STEAM-303030?style=for-the-badge&amp;logo=steam&amp;logoColor=ECB935" alt="STEAM"></a>
+<a href="https://github.com/NotDimension"><img src="https://img.shields.io/badge/GITHUB-303030?style=for-the-badge&amp;logo=github&amp;logoColor=ECB935" alt="GITHUB"></a>
+<a href="https://namemc.com/profile/NotDimension.1"><img src="https://img.shields.io/badge/NAMEMC-303030?style=for-the-badge&amp;logo=namemc&amp;logoColor=ECB935" alt="NAMEMC"></a>
+<a href="https://www.roblox.com/users/665215157/profile"><img src="https://img.shields.io/badge/ROBLOX-303030?style=for-the-badge&amp;logo=roblox&amp;logoColor=ECB935" alt="ROBLOX"></a>
+<a href="mailto:notdimension1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-303030?style=for-the-badge&amp;logo=gmail&amp;logoColor=ECB935" alt="EMAIL"></a>
 </p>
 
 <br>
@@ -252,10 +261,22 @@ Alongside development, I work on Minecraft server configuration, staff training,
 
 <br>
 
+## Connect with me
+
 <p align="center">
-<a href="https://notdimension.xyz"><b>Portfolio</b></a> &nbsp; · &nbsp;
-<a href="https://notdimension.xyz/contact">Contact</a> &nbsp; · &nbsp;
-<a href="https://www.twitch.tv/notdimension_">Twitch</a> &nbsp; · &nbsp;
-<a href="https://www.tiktok.com/@not_dimension">TikTok</a>
-<br><sub>NOTDIMENSION · SOUTH AFRICA</sub>
+<a href="https://notdimension.xyz"><img src="https://img.shields.io/badge/PORTFOLIO-ECB935?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=252525" alt="PORTFOLIO"></a>
+<a href="https://notdimension.xyz/contact"><img src="https://img.shields.io/badge/CONTACT-303030?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935" alt="CONTACT"></a>
+<a href="https://discord.com/users/753556348784083024"><img src="https://img.shields.io/badge/DISCORD-303030?style=for-the-badge&amp;logo=discord&amp;logoColor=ECB935" alt="DISCORD"></a>
+<a href="https://www.youtube.com/@NotDimension"><img src="https://img.shields.io/badge/YOUTUBE-303030?style=for-the-badge&amp;logo=youtube&amp;logoColor=ECB935" alt="YOUTUBE"></a>
+<a href="https://www.twitch.tv/notdimension_"><img src="https://img.shields.io/badge/TWITCH-303030?style=for-the-badge&amp;logo=twitch&amp;logoColor=ECB935" alt="TWITCH"></a>
+<a href="https://www.tiktok.com/@not_dimension"><img src="https://img.shields.io/badge/TIKTOK-303030?style=for-the-badge&amp;logo=tiktok&amp;logoColor=ECB935" alt="TIKTOK"></a>
+<br>
+<a href="https://open.spotify.com/user/31z2sjm4nmep3ecjeibav25czjsa"><img src="https://img.shields.io/badge/SPOTIFY-303030?style=for-the-badge&amp;logo=spotify&amp;logoColor=ECB935" alt="SPOTIFY"></a>
+<a href="https://steamcommunity.com/id/notdimension"><img src="https://img.shields.io/badge/STEAM-303030?style=for-the-badge&amp;logo=steam&amp;logoColor=ECB935" alt="STEAM"></a>
+<a href="https://github.com/NotDimension"><img src="https://img.shields.io/badge/GITHUB-303030?style=for-the-badge&amp;logo=github&amp;logoColor=ECB935" alt="GITHUB"></a>
+<a href="https://namemc.com/profile/NotDimension.1"><img src="https://img.shields.io/badge/NAMEMC-303030?style=for-the-badge&amp;logo=namemc&amp;logoColor=ECB935" alt="NAMEMC"></a>
+<a href="https://www.roblox.com/users/665215157/profile"><img src="https://img.shields.io/badge/ROBLOX-303030?style=for-the-badge&amp;logo=roblox&amp;logoColor=ECB935" alt="ROBLOX"></a>
+<a href="mailto:notdimension1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-303030?style=for-the-badge&amp;logo=gmail&amp;logoColor=ECB935" alt="EMAIL"></a>
 </p>
+
+<p align="center"><sub>NOTDIMENSION · SOUTH AFRICA</sub></p>
