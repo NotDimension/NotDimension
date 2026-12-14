@@ -40,6 +40,15 @@ I like projects where visual design serves a real purpose, from a shared digital
   <img alt="GitHub activity, toolkit and areas of focus" src="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/dashboard-dark.svg" width="100%">
 </picture>
 
+<p align="center">
+<a href="https://streak-stats.demolab.com/?user=NotDimension">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=NotDimension&amp;background=F4EFF2&amp;border=C9BFC3&amp;stroke=C9BFC3&amp;ring=A56812&amp;fire=A56812&amp;currStreakNum=252525&amp;sideNums=252525&amp;currStreakLabel=A56812&amp;sideLabels=625B61&amp;dates=625B61&amp;border_radius=12&amp;card_width=850">
+  <img src="https://streak-stats.demolab.com/?user=NotDimension&amp;background=242424&amp;border=57534D&amp;stroke=57534D&amp;ring=ECB935&amp;fire=ECB935&amp;currStreakNum=EAE4E7&amp;sideNums=EAE4E7&amp;currStreakLabel=ECB935&amp;sideLabels=EAE4E7&amp;dates=BDB8B9&amp;border_radius=12&amp;card_width=850" width="100%" alt="GitHub contribution total, current streak and longest streak">
+</picture>
+</a>
+</p>
+
 <p align="center"><a href="https://github.com/NotDimension?tab=overview"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> Contribution calendar</a> &nbsp; · &nbsp; <a href="https://streak-stats.demolab.com/?user=NotDimension">Live activity</a></p>
 
 <br>
@@ -51,7 +60,7 @@ Four projects that show the range of my work, from interactive interfaces to rea
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://notdimension.xyz/"><img src="./assets/avatar.webp" width="42" height="42" alt="NotDimension avatar"> &nbsp; <img src="./assets/project-personal.svg" width="300" alt="NotDimension: Personal portfolio"></a>
+<a href="https://notdimension.xyz/"><img src="./assets/project-personal.svg" width="420" alt="NotDimension: Personal portfolio"></a>
 <br><br>
 A personal identity and professional showcase with amber lighting, marble textures and interactive character viewers.
 <br><br>
@@ -63,7 +72,7 @@ Discord profile caching, animated entry, music controls, theme switching and a G
 <a href="https://notdimension.xyz/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a> &nbsp; <a href="https://github.com/NotDimension/NotDimension.github.io">Source code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://kritshr.xyz/"><img src="./assets/avatars/424010707034570779.svg" width="42" height="42" alt="Kritshr avatar"> &nbsp; <img src="./assets/project-kritshr.svg" width="300" alt="Kritshr: Live Garden"></a>
+<a href="https://kritshr.xyz/"><img src="./assets/project-kritshr.svg" width="420" alt="Kritshr: Live Garden"></a>
 <br><br>
 An explorable garden with themed rooms, atmospheric sound and shared environmental events.
 <br><br>
@@ -77,7 +86,7 @@ Server controlled event timing, WebSocket broadcasts, visitor spirits, procedura
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://caliberdev.xyz/"><img src="./assets/avatars/1293164546005012512.svg" width="42" height="42" alt="Caliber avatar"> &nbsp; <img src="./assets/project-caliber.svg" width="300" alt="Caliber: Immersive interface"></a>
+<a href="https://caliberdev.xyz/"><img src="./assets/project-caliber.svg" width="420" alt="Caliber: Immersive interface"></a>
 <br><br>
 Layered scenery and a dedicated navigation rail combine with an editable content system.
 <br><br>
@@ -89,7 +98,7 @@ Validated content with defaults, server side storage, Discord metadata caching, 
 <a href="https://caliberdev.xyz/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/NotDimension/staff-handbook"><img src="./assets/project-handbook.svg" width="350" alt="Staff Handbook: Community infrastructure"></a>
+<a href="https://github.com/NotDimension/staff-handbook"><img src="./assets/project-handbook.svg" width="420" alt="Staff Handbook: Community infrastructure"></a>
 <br><br>
 A structured portal for staff operations, designed to replace fragmented chat based documentation.
 <br><br>
@@ -144,7 +153,7 @@ More websites, each with its own identity and interactive details.
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://al-portfolio.pages.dev/"><img src="./assets/avatars/1223739092366524497.svg" width="42" height="42" alt="Al avatar"> &nbsp; <img src="./assets/project-al.svg" width="300" alt="Al: Cosmic ambience"></a>
+<a href="https://al-portfolio.pages.dev/"><img src="./assets/project-al.svg" width="420" alt="Al: Cosmic ambience"></a>
 <br><br>
 A violet creator portfolio built around depth and atmospheric movement.
 <br><br>
@@ -156,7 +165,7 @@ Star field, cursor glow, tilt cards, animated entry and Discord avatars.
 <a href="https://al-portfolio.pages.dev/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://bobbster.pages.dev/"><img src="./assets/avatars/1229446325133901949.svg" width="42" height="42" alt="Bobbster avatar"> &nbsp; <img src="./assets/project-bobbster.svg" width="300" alt="Bobbster: Animated identity"></a>
+<a href="https://bobbster.pages.dev/"><img src="./assets/project-bobbster.svg" width="420" alt="Bobbster: Animated identity"></a>
 <br><br>
 A character focused staffing showcase with a glowing portrait and atmospheric particles.
 <br><br>
@@ -170,7 +179,7 @@ Discord avatar retrieval, animated introduction and portrait effects.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ohdelay.pages.dev/"><img src="./assets/avatars/849599398043844619.svg" width="42" height="42" alt="Delay avatar"> &nbsp; <img src="./assets/project-delay.svg" width="300" alt="Delay: Minecraft profile"></a>
+<a href="https://ohdelay.pages.dev/"><img src="./assets/project-delay.svg" width="420" alt="Delay: Minecraft profile"></a>
 <br><br>
 A staffing portfolio that brings the Minecraft character directly into its hero.
 <br><br>
@@ -182,7 +191,7 @@ Skin viewer, theme controls, animated name effects and live server cards.
 <a href="https://ohdelay.pages.dev/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://caleb-staff.pages.dev/"><img src="./assets/avatars/964672784829648946.svg" width="42" height="42" alt="Caleb avatar"> &nbsp; <img src="./assets/project-caleb.svg" width="300" alt="Caleb: Live community data"></a>
+<a href="https://caleb-staff.pages.dev/"><img src="./assets/project-caleb.svg" width="420" alt="Caleb: Live community data"></a>
 <br><br>
 A cinematic hero paired with measurable community experience.
 <br><br>
@@ -196,7 +205,7 @@ Discord presence, animated counters, vouch carousel and skin viewer.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://olliefrs.pages.dev/"><img src="./assets/avatars/1421622802376691712.svg" width="42" height="42" alt="Ollie avatar"> &nbsp; <img src="./assets/project-ollie.svg" width="300" alt="Ollie: Atmospheric profile"></a>
+<a href="https://olliefrs.pages.dev/"><img src="./assets/project-ollie.svg" width="420" alt="Ollie: Atmospheric profile"></a>
 <br><br>
 Layered visuals balance personal identity with community experience.
 <br><br>
@@ -208,7 +217,7 @@ Animated introduction, particles, Minecraft skin and Discord integration.
 <a href="https://olliefrs.pages.dev/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://oofer-portfolio.pages.dev/"><img src="./assets/avatars/1048602893302898688.svg" width="42" height="42" alt="Oofer avatar"> &nbsp; <img src="./assets/project-oofer.svg" width="300" alt="Oofer: Cinematic landscape"></a>
+<a href="https://oofer-portfolio.pages.dev/"><img src="./assets/project-oofer.svg" width="420" alt="Oofer: Cinematic landscape"></a>
 <br><br>
 A flower field video creates an atmospheric entrance to a staffing portfolio.
 <br><br>
@@ -222,7 +231,7 @@ Video hero, scroll reveals, skin viewer and Discord invites.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://swyftt.pages.dev/"><img src="./assets/avatars/1046036934297927690.svg" width="42" height="42" alt="Swyftt avatar"> &nbsp; <img src="./assets/project-swyftt.svg" width="300" alt="Swyftt: Server experience"></a>
+<a href="https://swyftt.pages.dev/"><img src="./assets/project-swyftt.svg" width="420" alt="Swyftt: Server experience"></a>
 <br><br>
 A clear showcase of server roles and responsibilities.
 <br><br>
@@ -234,7 +243,7 @@ Animated particles, image palette tools and live member counts.
 <a href="https://swyftt.pages.dev/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://gems-portfolio.pages.dev/"><img src="./assets/avatars/913847712691126363.svg" width="42" height="42" alt="Gems avatar"> &nbsp; <img src="./assets/project-gems.svg" width="300" alt="Gems: Community showcase"></a>
+<a href="https://gems-portfolio.pages.dev/"><img src="./assets/project-gems.svg" width="420" alt="Gems: Community showcase"></a>
 <br><br>
 Achievements, responsibilities and server history organised into distinct sections.
 <br><br>
@@ -248,7 +257,7 @@ Animated background, skin viewer, scroll reveals and vouch carousel.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://notdimension.github.io/fear-portfolio/"><img src="./assets/avatars/fear.svg" width="42" height="42" alt="Fear avatar"> &nbsp; <img src="./assets/project-fear.svg" width="300" alt="Fear: Music and glass"></a>
+<a href="https://notdimension.github.io/fear-portfolio/"><img src="./assets/project-fear.svg" width="420" alt="Fear: Music and glass"></a>
 <br><br>
 Leaf artwork, frosted glass and a dedicated navigation sidebar create a distinct Discord and Roblox portfolio.
 <br><br>
@@ -259,7 +268,7 @@ Music shuffle, animated entry, particles and responsive wallpaper.
 <br><br>
 <a href="https://notdimension.github.io/fear-portfolio/"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Visit website</b></a>
 </td>
-<td width="50%" valign="top"><a href="https://notdimension.xyz/#/portfolios"><img src="./assets/project-gallery.svg" width="350" alt="Full portfolio gallery"></a><br><br>Explore more client work, portfolio reviews and community experience.<br><br><a href="https://notdimension.xyz/#/portfolios"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Full collection</b></a></td>
+<td width="50%" valign="top"><a href="https://notdimension.xyz/#/portfolios"><img src="./assets/project-gallery.svg" width="420" alt="Full portfolio gallery"></a><br><br>Explore more client work, portfolio reviews and community experience.<br><br><a href="https://notdimension.xyz/#/portfolios"><img src="./assets/icons/external.svg" width="16" height="16" alt=""> <b>Full collection</b></a></td>
 </tr>
 </table>
 
