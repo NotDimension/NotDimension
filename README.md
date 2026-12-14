@@ -9,28 +9,69 @@
   <a href="https://notdimension.xyz/contact"><img alt="Get in touch" src="https://img.shields.io/badge/GET_IN_TOUCH-252525?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935"></a>
 </p>
 
-## About me
-
-I'm NotDimension, a Minecraft server developer and community manager from South Africa. My work spans plugin configuration, staff infrastructure, community engagement and interactive web development.
-
-I enjoy building systems that work well behind the scenes and interfaces that feel considered on the surface. I also design and develop portfolio sites for other creators.
+I'm NotDimension, a Minecraft server developer and community manager from South Africa. I work across interactive web development, plugin configuration, staff infrastructure and community systems, and build portfolio websites for other creators.
 
 ## Selected work
 
-| Project | Overview | Explore |
-| :--- | :--- | :--- |
-| **01 / NotDimension** | My personal portfolio, featuring interactive design, professional experience and a collection of client projects.<br><sub>React · TypeScript · Framer Motion · Three.js</sub> | [Live site ↗](https://notdimension.xyz)<br>[Source ↗](https://github.com/NotDimension/NotDimension.github.io) |
-| **02 / Staff Handbook** | A web-based project for staff documentation and community operations.<br><sub>React · TypeScript · TanStack · Tailwind CSS</sub> | [Source ↗](https://github.com/NotDimension/staff-handbook) |
+### 01 / NotDimension — personal portfolio
 
-<sub>More client work: <a href="https://kritshr.xyz/">Kritshr</a> · <a href="https://al-portfolio.pages.dev/">Al</a> · <a href="https://caliberdev.xyz/">Caliber</a> · <a href="https://notdimension.xyz/portfolios">Portfolio gallery</a></sub>
+<a href="https://notdimension.xyz/"><img src="https://raw.githubusercontent.com/NotDimension/NotDimension.github.io/main/public/embed-hero-preview.png" alt="NotDimension portfolio homepage with charcoal marble backdrop, amber accents and a circular profile portrait" width="100%"></a>
+
+A personal site bringing together my development work, staffing experience and client projects. It features an interactive interface, theme switching, live integrations and a custom visual identity.
+
+<sub>React · TypeScript · Framer Motion · Three.js · Cloudflare</sub>
+
+**[Visit website ↗](https://notdimension.xyz/)** &nbsp; / &nbsp; [View source](https://github.com/NotDimension/NotDimension.github.io)
+
+### 02 / Staff Handbook — community infrastructure
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/handbook-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/handbook-light.svg">
+  <img alt="Staff Handbook feature map: staff rules, quota, tickets, punishments, roles, commands, staff and FAQ" src="./assets/handbook-dark.svg" width="100%">
+</picture>
+
+A structured web-based handbook for staff operations, moderation guidance and training. Built to make essential documentation easier to navigate.
+
+<sub>React · TypeScript · TanStack · Tailwind CSS. Illustration shows the actual project sections, not a browser screenshot.</sub>
+
+**[View source ↗](https://github.com/NotDimension/staff-handbook)**
+
+---
+
+## Websites for other creators
+
+### 03 / Al — featured client portfolio
+
+<a href="https://al-portfolio.pages.dev/"><img src="https://raw.githubusercontent.com/NotDimension/NotDimension.github.io/main/public/al-portfolio-preview.png" alt="Al portfolio homepage with violet glow, connected particles and a circular illustrated avatar" width="100%"></a>
+
+A creator portfolio with a purple visual identity and a minimal, atmospheric hero.
+
+**[Visit website ↗](https://al-portfolio.pages.dev/)**
+
+### More portfolio work
+
+A selection of published website projects from my portfolio gallery. Private source repositories are intentionally not linked.
+
+| Website | Visit | Website | Visit |
+| :--- | :--- | :--- | :--- |
+| Kritshr | [Live site ↗](https://kritshr.xyz/) | Caliber | [Live site ↗](https://caliberdev.xyz/) |
+| Bobbster | [Live site ↗](https://bobbster.pages.dev/) | Delay | [Live site ↗](https://ohdelay.pages.dev/) |
+| Caleb | [Live site ↗](https://caleb-staff.pages.dev/) | Ollie | [Live site ↗](https://olliefrs.pages.dev/) |
+| Oofer | [Live site ↗](https://oofer-portfolio.pages.dev/) | Swyftt | [Live site ↗](https://swyftt.pages.dev/) |
+| Gems | [Live site ↗](https://gems-portfolio.pages.dev/) | Full gallery | [Explore ↗](https://notdimension.xyz/portfolios) |
+
+<sub>Project images above are existing captures from my portfolio assets.</sub>
+
+---
 
 ## What I do
 
-| **Development** | **Community &amp; infrastructure** |
+| Development &amp; design | Community &amp; infrastructure |
 | :--- | :--- |
-| Responsive websites &amp; interactive interfaces | Minecraft plugin configuration |
-| Portfolio design &amp; deployment | Staff management &amp; training |
-| Game mechanics &amp; UI experimentation | Moderation workflows &amp; documentation |
+| Responsive websites and interactive interfaces | Minecraft plugin configuration |
+| Portfolio design and deployment | Staff management and training |
+| Gameplay mechanics and UI experimentation | Moderation workflows and documentation |
 
 ## Toolkit
 
