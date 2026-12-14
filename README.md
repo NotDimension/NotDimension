@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="NotDimension, Server Admin and Developer" src="./assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/banner-light.svg">
+  <img alt="NotDimension, Server Admin and Developer" src="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/banner-dark.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -14,9 +14,9 @@
 I'm NotDimension, a developer and community manager from South Africa. I build interactive websites, configure Minecraft servers and create practical systems for online communities. Each project has its own identity, from living gardens to cinematic interfaces.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-light.svg">
-  <img alt="Featured work" src="./assets/work-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/work-light.svg">
+  <img alt="Featured work" src="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/work-dark.svg" width="100%">
 </picture>
 
 <table width="100%">
@@ -25,9 +25,9 @@ I'm NotDimension, a developer and community manager from South Africa. I build i
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/clients-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/clients-light.svg">
-  <img alt="Websites for other creators" src="./assets/clients-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/clients-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/clients-light.svg">
+  <img alt="Websites for other creators" src="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/clients-dark.svg" width="100%">
 </picture>
 
 <table width="100%">
@@ -48,9 +48,9 @@ I'm NotDimension, a developer and community manager from South Africa. I build i
 
 <a href="https://github.com/NotDimension?tab=overview">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dashboard-light.svg">
-  <img alt="GitHub activity, development and community focus, and toolkit" src="./assets/dashboard-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/dashboard-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/dashboard-light.svg">
+  <img alt="GitHub activity, development and community focus, and toolkit" src="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/dashboard-dark.svg" width="100%">
 </picture>
 </a>
 
