@@ -9,6 +9,8 @@
   <a href="https://notdimension.xyz/contact"><img alt="Get in touch" src="https://img.shields.io/badge/GET_IN_TOUCH-252525?style=for-the-badge&amp;logo=maildotru&amp;logoColor=ECB935"></a>
 </p>
 
+### Building things that people actually use.
+
 I'm NotDimension, a Minecraft server developer and community manager from South Africa. I work across interactive web development, plugin configuration, staff infrastructure and community systems, and build portfolio websites for other creators.
 
 ## Selected work
@@ -51,17 +53,30 @@ A creator portfolio with a purple visual identity and a minimal, atmospheric her
 
 ### More portfolio work
 
-A selection of published website projects from my portfolio gallery. Private source repositories are intentionally not linked.
+<table>
+<tr>
+<td width="50%"><b>Kritshr</b><br><sub>Creator portfolio</sub><br><a href="https://kritshr.xyz/">Visit website ↗</a></td>
+<td width="50%"><b>Caliber</b><br><sub>Creator portfolio</sub><br><a href="https://caliberdev.xyz/">Visit website ↗</a></td>
+</tr>
+<tr>
+<td><b>Bobbster</b><br><a href="https://bobbster.pages.dev/">Visit website ↗</a></td>
+<td><b>Delay</b><br><a href="https://ohdelay.pages.dev/">Visit website ↗</a></td>
+</tr>
+<tr>
+<td><b>Caleb</b><br><a href="https://caleb-staff.pages.dev/">Visit website ↗</a></td>
+<td><b>Ollie</b><br><a href="https://olliefrs.pages.dev/">Visit website ↗</a></td>
+</tr>
+<tr>
+<td><b>Oofer</b><br><a href="https://oofer-portfolio.pages.dev/">Visit website ↗</a></td>
+<td><b>Swyftt</b><br><a href="https://swyftt.pages.dev/">Visit website ↗</a></td>
+</tr>
+<tr>
+<td><b>Gems</b><br><a href="https://gems-portfolio.pages.dev/">Visit website ↗</a></td>
+<td><b>Explore the full collection</b><br><a href="https://notdimension.xyz/portfolios">Portfolio gallery ↗</a></td>
+</tr>
+</table>
 
-| Website | Visit | Website | Visit |
-| :--- | :--- | :--- | :--- |
-| Kritshr | [Live site ↗](https://kritshr.xyz/) | Caliber | [Live site ↗](https://caliberdev.xyz/) |
-| Bobbster | [Live site ↗](https://bobbster.pages.dev/) | Delay | [Live site ↗](https://ohdelay.pages.dev/) |
-| Caleb | [Live site ↗](https://caleb-staff.pages.dev/) | Ollie | [Live site ↗](https://olliefrs.pages.dev/) |
-| Oofer | [Live site ↗](https://oofer-portfolio.pages.dev/) | Swyftt | [Live site ↗](https://swyftt.pages.dev/) |
-| Gems | [Live site ↗](https://gems-portfolio.pages.dev/) | Full gallery | [Explore ↗](https://notdimension.xyz/portfolios) |
-
-<sub>Project images above are existing captures from my portfolio assets.</sub>
+<sub>Client websites are linked directly; private source repositories remain private. Project screenshots are existing portfolio assets.</sub>
 
 ---
 
@@ -72,6 +87,20 @@ A selection of published website projects from my portfolio gallery. Private sou
 | Responsive websites and interactive interfaces | Minecraft plugin configuration |
 | Portfolio design and deployment | Staff management and training |
 | Gameplay mechanics and UI experimentation | Moderation workflows and documentation |
+
+## Development activity
+
+<p align="center">
+  <a href="https://github.com/NotDimension?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=NotDimension&amp;background=252525&amp;border=555457&amp;stroke=555457&amp;ring=ECB935&amp;fire=ECB935&amp;currStreakNum=EAE4E7&amp;sideNums=EAE4E7&amp;currStreakLabel=ECB935&amp;sideLabels=EAE4E7&amp;dates=B1ADB0&amp;border_radius=12&amp;card_width=700">
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=NotDimension&amp;background=F5F1F3&amp;border=C0B9BE&amp;stroke=C0B9BE&amp;ring=A66B18&amp;fire=A66B18&amp;currStreakNum=252525&amp;sideNums=252525&amp;currStreakLabel=A66B18&amp;sideLabels=252525&amp;dates=635F64&amp;border_radius=12&amp;card_width=700">
+      <img alt="GitHub contribution totals, current streak and longest streak" src="https://streak-stats.demolab.com/?user=NotDimension&amp;background=252525&amp;border=555457&amp;stroke=555457&amp;ring=ECB935&amp;fire=ECB935&amp;currStreakNum=EAE4E7&amp;sideNums=EAE4E7&amp;currStreakLabel=ECB935&amp;sideLabels=EAE4E7&amp;dates=B1ADB0&amp;border_radius=12&amp;card_width=700" width="100%">
+    </picture>
+  </a>
+</p>
+
+<sub>Contribution statistics are generated from GitHub activity by <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Streak Stats</a>. See the native contribution calendar below for more detail.</sub>
 
 ## Toolkit
 
@@ -90,5 +119,6 @@ A selection of published website projects from my portfolio gallery. Private sou
   <a href="https://www.twitch.tv/notdimension_">Twitch</a> &nbsp; / &nbsp;
   <a href="https://www.tiktok.com/@not_dimension">TikTok</a>
   <br><br>
+  <img src="./assets/avatar.webp" width="48" alt="NotDimension cat avatar"><br>
   <sub>NOTDIMENSION / SOUTH AFRICA</sub>
 </p>
