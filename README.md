@@ -80,7 +80,7 @@ Each portfolio has its own identity. These are the visual details, useful integr
 <td width="50%" valign="top">
 <a href="https://kritshr.xyz/"><img src="./assets/project-kritshr.svg" width="400" alt="Kritshr"></a>
 <br><br>
-<img src="./assets/avatars/424010707034570779.svg" width="38" height="38" alt="Kritshr avatar" align="left">&nbsp; <b>Kritshr</b><br>
+<img src="https://japi.rest/discord/v1/user/424010707034570779/avatar?size=128" width="38" height="38" alt="Kritshr avatar" align="left">&nbsp; <b>Kritshr</b><br>
 Living garden<br clear="left"><br>
 An interactive garden with themed rooms, ambient audio and a changing atmosphere. It turns browsing a portfolio into exploring a small world.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -105,7 +105,7 @@ Music player, interactive effects, blog routes and public vouches.<br><br>
 <td width="50%" valign="top">
 <a href="https://al-portfolio.pages.dev/"><img src="./assets/project-al.svg" width="400" alt="Al"></a>
 <br><br>
-<img src="./assets/avatars/1223739092366524497.svg" width="38" height="38" alt="Al avatar" align="left">&nbsp; <b>Al</b><br>
+<img src="https://japi.rest/discord/v1/user/1223739092366524497/avatar?size=128" width="38" height="38" alt="Al avatar" align="left">&nbsp; <b>Al</b><br>
 Cosmic ambience<br clear="left"><br>
 A violet cosmic atmosphere that uses depth, movement and subtle lighting to create a distinct creator identity.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -115,7 +115,7 @@ Star field, cursor glow, tilt cards, animated entry and live Discord avatar.<br>
 <td width="50%" valign="top">
 <a href="https://bobbster.pages.dev/"><img src="./assets/project-bobbster.svg" width="400" alt="Bobbster"></a>
 <br><br>
-<img src="./assets/avatars/1229446325133901949.svg" width="38" height="38" alt="Bobbster avatar" align="left">&nbsp; <b>Bobbster</b><br>
+<img src="https://japi.rest/discord/v1/user/1229446325133901949/avatar?size=128" width="38" height="38" alt="Bobbster avatar" align="left">&nbsp; <b>Bobbster</b><br>
 Animated identity<br clear="left"><br>
 A character focused staffing portfolio with a glowing portrait, atmospheric particles and an animated introduction.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -130,7 +130,7 @@ Discord avatar retrieval, portrait glow, animated transitions and experience sec
 <td width="50%" valign="top">
 <a href="https://ohdelay.pages.dev/"><img src="./assets/project-delay.svg" width="400" alt="Delay"></a>
 <br><br>
-<img src="./assets/avatars/849599398043844619.svg" width="38" height="38" alt="Delay avatar" align="left">&nbsp; <b>Delay</b><br>
+<img src="https://japi.rest/discord/v1/user/849599398043844619/avatar?size=128" width="38" height="38" alt="Delay avatar" align="left">&nbsp; <b>Delay</b><br>
 Minecraft profile<br clear="left"><br>
 A staffing portfolio that puts the Minecraft character directly into the experience rather than using a static picture.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -140,7 +140,7 @@ Interactive skin viewer, theme controls, animated name effects and live communit
 <td width="50%" valign="top">
 <a href="https://caleb-staff.pages.dev/"><img src="./assets/project-caleb.svg" width="400" alt="Caleb"></a>
 <br><br>
-<img src="./assets/avatars/964672784829648946.svg" width="38" height="38" alt="Caleb avatar" align="left">&nbsp; <b>Caleb</b><br>
+<img src="https://japi.rest/discord/v1/user/964672784829648946/avatar?size=128" width="38" height="38" alt="Caleb avatar" align="left">&nbsp; <b>Caleb</b><br>
 Live community data<br clear="left"><br>
 A cinematic hero combined with measurable experience, live profile information and a clear presentation of community roles.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -155,7 +155,7 @@ Discord presence, animated counters, vouch carousel and Minecraft skin viewer.<b
 <td width="50%" valign="top">
 <a href="https://olliefrs.pages.dev/"><img src="./assets/project-ollie.svg" width="400" alt="Ollie"></a>
 <br><br>
-<img src="./assets/avatars/1421622802376691712.svg" width="38" height="38" alt="Ollie avatar" align="left">&nbsp; <b>Ollie</b><br>
+<img src="https://japi.rest/discord/v1/user/1421622802376691712/avatar?size=128" width="38" height="38" alt="Ollie avatar" align="left">&nbsp; <b>Ollie</b><br>
 Atmospheric profile<br clear="left"><br>
 A layered staffing portfolio that balances personal identity, community experience and social proof.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -165,7 +165,7 @@ Particles, animated introduction, Minecraft skin display and Discord integration
 <td width="50%" valign="top">
 <a href="https://oofer-portfolio.pages.dev/"><img src="./assets/project-oofer.svg" width="400" alt="Oofer"></a>
 <br><br>
-<img src="./assets/avatars/1048602893302898688.svg" width="38" height="38" alt="Oofer avatar" align="left">&nbsp; <b>Oofer</b><br>
+<img src="https://japi.rest/discord/v1/user/1048602893302898688/avatar?size=128" width="38" height="38" alt="Oofer avatar" align="left">&nbsp; <b>Oofer</b><br>
 Cinematic landscape<br clear="left"><br>
 A cinematic flower field video creates an atmospheric entrance, followed by organised staff experience and responsibilities.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -180,7 +180,7 @@ Video hero, scroll reveals, Minecraft skin viewer and Discord invites.<br><br>
 <td width="50%" valign="top">
 <a href="https://swyftt.pages.dev/"><img src="./assets/project-swyftt.svg" width="400" alt="Swyftt"></a>
 <br><br>
-<img src="./assets/avatars/1046036934297927690.svg" width="38" height="38" alt="Swyftt avatar" align="left">&nbsp; <b>Swyftt</b><br>
+<img src="https://japi.rest/discord/v1/user/1046036934297927690/avatar?size=128" width="38" height="38" alt="Swyftt avatar" align="left">&nbsp; <b>Swyftt</b><br>
 Server experience<br clear="left"><br>
 A community experience showcase designed around readable server cards, roles and responsibilities.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
@@ -190,7 +190,7 @@ Animated particles, image palette tools and live member counts.<br><br>
 <td width="50%" valign="top">
 <a href="https://gems-portfolio.pages.dev/"><img src="./assets/project-gems.svg" width="400" alt="Gems"></a>
 <br><br>
-<img src="./assets/avatars/913847712691126363.svg" width="38" height="38" alt="Gems avatar" align="left">&nbsp; <b>Gems</b><br>
+<img src="https://japi.rest/discord/v1/user/913847712691126363/avatar?size=128" width="38" height="38" alt="Gems avatar" align="left">&nbsp; <b>Gems</b><br>
 Community showcase<br clear="left"><br>
 A staffing portfolio that separates achievements, responsibilities and server experience into clearly organised sections.<br><br>
 <img src="./assets/icons/features.svg" width="16" height="16" alt=""> <b>Standout features</b><br>
