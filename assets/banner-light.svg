@@ -1,28 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
-<title id="title">NotDimension</title><desc id="desc">Independent creator in South Africa. Development, design and community management.</desc>
-<defs>
-<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f9f8fd"/><stop offset="1" stop-color="#eeebf8"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#6747aa" stop-opacity=".17"/><stop offset="1" stop-color="#6747aa" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7252b2" stroke-opacity=".085"/></pattern>
-</defs>
-<rect x="1" y="1" width="1118" height="328" rx="18" fill="url(#bg)" stroke="#7252b2" stroke-opacity=".25"/>
-<rect x="2" y="2" width="1116" height="326" rx="17" fill="url(#grid)"/>
-<ellipse cx="891" cy="158" rx="220" ry="157" fill="url(#halo)"/>
-<g transform="translate(892 155)" fill="none" stroke="#6747aa">
-<circle r="123" stroke-opacity=".24" stroke-dasharray="2 7"/>
-<path d="M0 -111 111 0 0 111 -111 0Z" stroke-opacity=".23"/>
-<path d="M0 -88 88 0 0 88 -88 0Z" stroke-opacity=".4"/>
-<path d="M0 -66 66 0 0 66 -66 0Z" stroke-opacity=".7"/>
-<path d="M0 -45 45 0 0 45 -45 0Z" stroke-opacity=".38"/>
-<path d="M-24 29V-29L24 29V-29" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cy="-111" r="3" fill="#6747aa"/><circle cx="111" r="3" fill="#6747aa"/>
-</g>
-<g font-family="Arial, Helvetica, sans-serif">
-<circle cx="60" cy="53" r="4" fill="#6747aa"/>
-<text x="74" y="58" font-size="14" font-weight="600" letter-spacing="2.7" fill="#6747aa">INDEPENDENT CREATOR / SOUTH AFRICA</text>
-<text x="53" y="150" font-size="84" font-weight="700" letter-spacing="-4" fill="#242136">Not<tspan fill="#6747aa">Dimension</tspan></text>
-<text x="60" y="187" font-size="21" fill="#635e77">Development / Design / Community Management</text>
-<path d="M60 222H650" stroke="#7252b2" stroke-opacity=".3"/>
-<text x="60" y="260" font-family="monospace" font-size="15" letter-spacing="2" fill="#6747aa">NOTDIMENSION.XYZ</text>
-<text x="1059" y="284" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="1" fill="#635e77">01 / PORTFOLIO</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+<title id="title">NotDimension — Server Admin &amp; Developer</title><desc id="desc">Portfolio-inspired charcoal, cream and amber banner. South Africa. Web development, Minecraft and community systems.</desc>
+<defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#EAE4E7"/><stop offset="1" stop-color="#F7F3F5"/></linearGradient><radialGradient id="glow"><stop stop-color="#ECB935" stop-opacity="0.22"/><stop offset="1" stop-color="#ECB935" stop-opacity="0"/></radialGradient><linearGradient id="rule"><stop stop-color="#C8841D"/><stop offset="1" stop-color="#C8841D" stop-opacity="0"/></linearGradient><clipPath id="clip"><rect x="1" y="1" width="1118" height="348" rx="16"/></clipPath></defs>
+<rect x="1" y="1" width="1118" height="348" rx="16" fill="url(#surface)" stroke="#8C8C8E" stroke-opacity=".5"/>
+<g clip-path="url(#clip)"><ellipse cx="904" cy="151" rx="330" ry="250" fill="url(#glow)"/><g fill="none"><path d="M620 -25 C520 90 1000 44 875 153 S740 266 1090 385" stroke="#8C8C8E" stroke-width="1.2" opacity="0.19"/><path d="M643 -25 C551 90 1011 44 896 153 S769 266 1108 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.08"/><path d="M666 -25 C582 90 1022 44 917 153 S798 266 1126 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.08"/><path d="M689 -25 C613 90 1033 44 938 153 S827 266 1144 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.19"/><path d="M712 -25 C644 90 1044 44 959 153 S856 266 1162 385" stroke="#8C8C8E" stroke-width="1.2" opacity="0.08"/><path d="M735 -25 C675 90 1055 44 980 153 S885 266 1180 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.08"/><path d="M758 -25 C706 90 1066 44 1001 153 S914 266 1198 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.19"/><path d="M781 -25 C737 90 1077 44 1022 153 S943 266 1216 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.08"/><path d="M804 -25 C768 90 1088 44 1043 153 S972 266 1234 385" stroke="#8C8C8E" stroke-width="1.2" opacity="0.08"/><path d="M827 -25 C799 90 1099 44 1064 153 S1001 266 1252 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.19"/><path d="M850 -25 C830 90 1110 44 1085 153 S1030 266 1270 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.08"/><path d="M873 -25 C861 90 1121 44 1106 153 S1059 266 1288 385" stroke="#8C8C8E" stroke-width="0.7" opacity="0.08"/></g>
+<g fill="#C8841D" opacity=".45"><circle cx="720" cy="20" r="1.8"/><circle cx="793" cy="67" r="0.8"/><circle cx="866" cy="114" r="0.8"/><circle cx="939" cy="161" r="0.8"/><circle cx="1012" cy="208" r="1.8"/><circle cx="1085" cy="255" r="0.8"/><circle cx="783" cy="302" r="0.8"/><circle cx="856" cy="49" r="0.8"/><circle cx="929" cy="96" r="1.8"/><circle cx="1002" cy="143" r="0.8"/><circle cx="1075" cy="190" r="0.8"/><circle cx="773" cy="237" r="0.8"/><circle cx="846" cy="284" r="1.8"/><circle cx="919" cy="31" r="0.8"/><circle cx="992" cy="78" r="0.8"/><circle cx="1065" cy="125" r="0.8"/><circle cx="763" cy="172" r="1.8"/><circle cx="836" cy="219" r="0.8"/></g>
+<g transform="translate(913 169)" fill="none" stroke="#A96B13">
+<circle r="104" stroke-opacity=".24"/><circle r="124" stroke-opacity=".20" stroke-dasharray="3 9"/><circle r="83" stroke-opacity=".46"/>
+<path d="M0 -64 56 -32 56 32 0 64 -56 32 -56 -32Z M-56 -32 0 0 56 -32 M0 0V64 M0 -64V-24" stroke-width="2.4" stroke-linejoin="round" stroke-opacity=".88"/>
+<path d="M-43 -25 0 -49 43 -25" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="104" r="3.5" fill="#A96B13"/><circle cy="-124" r="2.5" fill="#A96B13"/></g></g>
+<g font-family="monospace">
+<rect x="52" y="35" width="272" height="34" rx="17" fill="#F9F6F7" stroke="#8C8C8E" stroke-opacity=".5"/>
+<path d="M70 46l6 6-6 6-6-6Z" fill="#A96B13"/>
+<text x="85" y="56" font-size="13" font-weight="600" letter-spacing="1.2" fill="#252525">SERVER ADMIN &amp; DEVELOPER</text>
+<text x="49" y="150" font-size="76" font-weight="700" letter-spacing="-4.3" fill="#252525">Not<tspan fill="#A96B13">Dimension</tspan></text>
+<text x="55" y="189" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#666369">Building communities, configuring servers</text>
+<text x="55" y="217" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#666369">and crafting digital experiences.</text>
+<path d="M55 246H648" stroke="url(#rule)" stroke-width="1.3"/>
+<g transform="translate(55 272)"><path d="M9 0a8 8 0 0 0-8 8c0 6 8 13 8 13s8-7 8-13a8 8 0 0 0-8-8Z" stroke="#A96B13" fill="none" stroke-width="1.6"/><circle cx="9" cy="8" r="2.5" fill="#A96B13"/><text x="27" y="13" font-size="14" fill="#666369">SOUTH AFRICA</text></g>
+<text x="55" y="322" font-size="12" letter-spacing="1.5" fill="#A96B13">NOTDIMENSION.XYZ</text>
+<text x="1063" y="322" text-anchor="end" font-size="12" letter-spacing="1.1" fill="#666369">01 / PORTFOLIO</text>
 </g></svg>
