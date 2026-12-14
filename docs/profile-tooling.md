@@ -30,3 +30,7 @@ The avatar refresh script requests public images using the configured user IDs, 
 ## Automation
 
 The validation workflow runs the unit tests and checks README image references. The refresh workflow runs on a schedule, on relevant script changes and by manual dispatch. It updates only the dashboard, cached avatars and their README references. The workflow uses repository-scoped write permissions to commit generated assets.
+
+## Licence
+
+The original Python code in `scripts/` and `tests/` is available under the [MIT licence](../LICENSE-TOOLS). Artwork, avatars, branding, personal information and other third-party material are excluded. Review the configured account names and user IDs before adapting the tools for another profile.

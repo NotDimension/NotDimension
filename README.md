@@ -118,6 +118,22 @@ Explore the implementation, setup instructions and verification workflows for my
 
 <br>
 
+## Open source developer tools
+
+<p><a href="https://github.com/NotDimension/NotDimension/tree/main/scripts"><img src="https://img.shields.io/badge/PROFILE_TOOLKIT-ECB935?style=for-the-badge&amp;logo=python&amp;logoColor=252525" alt="Profile toolkit"></a> <a href="./LICENSE-TOOLS"><img src="https://img.shields.io/badge/LICENSE-MIT-303030?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=ECB935" alt="MIT licence for Python tooling"></a></p>
+
+A small collection of Python utilities for maintaining GitHub profile documentation. The tools use the standard library and include automated tests.
+
+| Utility | What it does |
+| :--- | :--- |
+| [README asset validator](./scripts/check_profile.py) | Checks local image links, SVG namespaces, embedded image data and unsafe relative paths. |
+| [Contribution dashboard](./scripts/refresh_dashboard.py) | Validates contribution data and generates activity statistics and SVG heatmaps. |
+| [Avatar cache](./scripts/refresh_avatars.py) | Refreshes configured public Discord avatars and retains cached images when requests fail. |
+
+[Setup and documentation](./docs/profile-tooling.md) · [Unit tests](./tests/test_profile.py) · [MIT licence scope](./LICENSE-TOOLS)
+
+<br>
+
 ## Behind the interface
 
 Two examples of how the systems behind my websites work.
