@@ -1,7 +1,7 @@
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from scripts.sync_portfolio_theme import parse_theme, recolor_svg, render_readme, sync
+from scripts.sync_portfolio_theme import parse_theme, recolor_svg, render_readme, sync, pin_asset_urls
 
 CSS = """
 :root {
@@ -59,6 +59,18 @@ class ThemeTests(unittest.TestCase):
         updated = render_readme('<img src="./assets/icons/code.svg">', t)
         self.assertIn("raw.githubusercontent.com/NotDimension/NotDimension/main/assets/icons/code.svg?v=", updated)
         self.assertEqual(updated, render_readme(updated, t))
+
+    def test_immutable_asset_urls(self):
+        a, b = "a" * 40, "b" * 40
+        raw = '<picture><source srcset="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/banner-light.svg?v=old"><img src="./assets/icons/code.svg"></picture>'
+        pinned = pin_asset_urls(raw, a)
+        self.assertEqual(pinned.count("/" + a + "/assets/"), 2)
+        self.assertNotIn("?v=", pinned)
+        self.assertEqual(pinned, pin_asset_urls(pinned, a))
+        self.assertEqual(pin_asset_urls(pinned, b).count("/" + b + "/assets/"), 2)
+        self.assertEqual(pinned, render_readme(pinned, parse_theme(CSS)))
+        with self.assertRaises(ValueError):
+            pin_asset_urls(raw, "main")
 
     def test_theme_url_changes_only_images(self):
         t = parse_theme(CSS)

@@ -29,10 +29,13 @@ def image_urls(markdown):
 def asset_path(url, root, repository, branch):
     parsed = urlsplit(url)
     if parsed.scheme or parsed.netloc:
-        prefix = f"/{repository}/{branch}/"
+        prefix = f"/{repository}/"
         if parsed.hostname != RAW or not parsed.path.startswith(prefix):
             return None
-        path = unquote(parsed.path[len(prefix):])
+        ref, sep, relative = parsed.path[len(prefix):].partition("/")
+        if not sep or not (ref == branch or re.fullmatch(r"[0-9a-f]{40}", ref)):
+            return None
+        path = unquote(relative)
     else:
         path = unquote(parsed.path)
     candidate = (root / path).resolve()

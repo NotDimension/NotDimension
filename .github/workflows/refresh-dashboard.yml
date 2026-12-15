@@ -22,6 +22,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Validate refresh helpers
         run: python3 -m unittest discover -s tests -v
       - name: Refresh public contribution data
@@ -35,11 +38,21 @@ jobs:
         run: python3 scripts/sync_portfolio_theme.py
       - name: Check updated assets
         run: python3 scripts/check_profile.py
-      - name: Commit updated dashboard images
+      - name: Commit generated assets and pin immutable image URLs
         run: |
-          git add assets README.md
-          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh profile activity, avatars and portfolio theme"
-          git push
+          git add assets
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile artwork and theme"
+          fi
+          asset_ref=$(git log -1 --format=%H -- assets)
+          test -n "$asset_ref"
+          git diff --quiet "$asset_ref" -- assets
+          python3 scripts/sync_portfolio_theme.py --pin-assets "$asset_ref"
+          python3 scripts/check_profile.py
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish profile image revision"
+          fi
+          git push origin HEAD:main

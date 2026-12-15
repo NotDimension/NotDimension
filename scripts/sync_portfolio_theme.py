@@ -222,6 +222,29 @@ def render_readme(readme, themes):
         return re.sub(r'\b(src|srcset)="([^"]+)"', update_url, tag)
     return re.sub(r'<(?:img|source)\b[^<>]*>', update_tag, readme)
 
+def pin_asset_urls(readme, revision):
+    """Point each local SVG at an immutable commit containing its exact bytes."""
+    if not re.fullmatch(r"[0-9a-f]{40}", revision):
+        raise ValueError("Expected a full Git commit SHA")
+    prefix = RAW_PREFIX.removesuffix("main/assets/")
+    def update_tag(match):
+        def update_url(m):
+            attr, raw = m.groups()
+            url = html.unescape(raw)
+            parsed = urlsplit(url)
+            if url.startswith("./assets/") and parsed.path.endswith(".svg"):
+                relative = parsed.path[len("./assets/"):]
+            elif url.startswith(prefix):
+                path = parsed.path.removeprefix(urlsplit(prefix).path)
+                ref, sep, relative = path.partition("/assets/")
+                if not sep or not re.fullmatch(r"main|[0-9a-f]{40}", ref) or not relative.endswith(".svg"):
+                    return m[0]
+            else:
+                return m[0]
+            return f'{attr}="{html.escape(prefix + revision + "/assets/" + relative, quote=True)}"'
+        return re.sub(r'\b(src|srcset)="([^"]+)"', update_url, match[0])
+    return re.sub(r'<(?:img|source)\b[^<>]*>', update_tag, readme)
+
 def managed_assets(root):
     assets = root / "assets"
     for pattern in ("banner-*.svg", "dashboard-*.svg", "architecture-*.svg", "project-*.svg",
@@ -249,7 +272,15 @@ def sync(root, css):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--css", type=Path, help="Read a local CSS file instead of the portfolio source")
+    parser.add_argument("--pin-assets", metavar="COMMIT", help="Pin README SVG URLs to a commit after saving the generated assets")
     args = parser.parse_args()
+    if args.pin_assets:
+        readme = ROOT / "README.md"
+        original = readme.read_text(encoding="utf-8")
+        updated = pin_asset_urls(original, args.pin_assets)
+        if updated != original:
+            readme.write_text(updated, encoding="utf-8")
+        return
     if args.css:
         css = args.css.read_text(encoding="utf-8")
     else:

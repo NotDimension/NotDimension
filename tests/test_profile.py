@@ -44,6 +44,9 @@ class AssetTests(unittest.TestCase):
             image.write_text('<svg xmlns="http://www.w3.org/2000/svg"/>')
             (root / "README.md").write_text('<picture><source srcset="https://raw.githubusercontent.com/owner/repo/main/assets/ok.svg"><img src="./assets/ok.svg"></picture>')
             self.assertEqual(validate(root, "owner/repo"), [])
+            pinned = "https://raw.githubusercontent.com/owner/repo/" + "a" * 40 + "/assets/ok.svg"
+            (root / "README.md").write_text(f'<img src="{pinned}">')
+            self.assertEqual(validate(root, "owner/repo"), [])
             image.write_text('<svg xmlns="http://www.w3.org/2000 · svg"/>')
             self.assertTrue(validate(root, "owner/repo"))
             image.unlink()
