@@ -1,0 +1,39 @@
+{
+  "source": "https://raw.githubusercontent.com/NotDimension/NotDimension.github.io/main/src/index.css",
+  "themes": {
+    "dark": {
+      "accent": "#ECB936",
+      "bg": "#262626",
+      "border": "#4F4F52",
+      "brand": "#ECB936",
+      "end": "#1B1B1B",
+      "fg": "#EBE5E8",
+      "heat0": "#343435",
+      "heat1": "#6B592C",
+      "heat2": "#93772F",
+      "heat3": "#BA9432",
+      "heat4": "#ECB936",
+      "muted": "#9C9CA0",
+      "on-accent": "#1A1A1A",
+      "panel": "#303030",
+      "shine": "#F2D17A"
+    },
+    "light": {
+      "accent": "#E9AD16",
+      "bg": "#EDE8EB",
+      "border": "#BBBBBF",
+      "brand": "#BB7B1B",
+      "end": "#F2EEF1",
+      "fg": "#262626",
+      "heat0": "#DDD9DC",
+      "heat1": "#DCC2A2",
+      "heat2": "#D2AC79",
+      "heat3": "#C8964F",
+      "heat4": "#BB7B1B",
+      "muted": "#69696D",
+      "on-accent": "#1F1F1F",
+      "panel": "#F6F3F5",
+      "shine": "#7B5112"
+    }
+  }
+}
