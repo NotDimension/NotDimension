@@ -1,7 +1,7 @@
 """Synchronise profile graphics with the public portfolio CSS.
 
 Only annotated colour attributes are updated after initial migration.
-Client colours, SVG geometry, portraits and contribution values are retained.
+Every graphic colour follows the portfolio palette; geometry, portraits and data are retained.
 """
 import argparse
 import colorsys
@@ -78,7 +78,7 @@ def resolve_token(tokens, key, chain=()):
 def parse_theme(css):
     css = re.sub(r'/\*[\s\S]*?\*/', '', css)
     blocks = {}
-    for selector, mode in ((r':root', "light"), (r'\.dark', "dark")):
+    for selector, mode in ((r'(?<![\w-]):root', "light"), (r'(?<![\w.-])\.dark', "dark")):
         candidates = re.findall(selector + r'\s*\{([^{}]*)\}', css)
         if not candidates:
             raise ValueError(f"Missing {mode} CSS theme")
@@ -86,9 +86,14 @@ def parse_theme(css):
         for block in candidates:
             tokens.update(re.findall(r'--([\w-]+)\s*:\s*([^;{}]+);', block))
         blocks[mode] = tokens
+    # The site also overrides light tokens in an unlayered :root:not(.dark) rule.
+    # These declarations take precedence over the base layer.
+    light_overrides = {}
+    for block in re.findall(r':root:not\(\s*\.dark\s*\)\s*\{([^{}]*)\}', css):
+        light_overrides.update(re.findall(r'--([\w-]+)\s*:\s*([^;{}]+);', block))
     result = {}
     for mode in ("light", "dark"):
-        tokens = {**blocks["light"], **blocks[mode]}
+        tokens = {**blocks["light"], **(light_overrides if mode == "light" else blocks["dark"])}
         raw = {key: resolve_token(tokens, key) for key in REQUIRED}
         bg = raw["background"][0]
         colors = {key: mix(bg, col, alpha) for key, (col, alpha) in raw.items()}
@@ -100,6 +105,8 @@ def parse_theme(css):
             "on-accent": colors["accent-foreground"],
             "end": mix(bg, "#000000" if mode == "dark" else "#FFFFFF", .28),
             "shine": mix(brand, "#FFFFFF" if mode == "dark" else "#000000", .34),
+            "brand-soft": mix(brand, colors["foreground"], .28),
+            "brand-mid": mix(brand, colors["foreground"], .14),
             "heat0": mix(bg, colors["muted-foreground"], .12),
             **{f"heat{i}": mix(bg, brand, f) for i, f in enumerate((.35, .55, .75, 1), 1)},
         }
@@ -125,7 +132,35 @@ LIGHT = {
     "#A96D1B":"heat3", "#7D4C10":"heat4",
 }
 
-def recolor_svg(svg, palette, mode):
+# Previously fixed client colours and diagram highlights now follow the brand.
+# Use semantic mappings for legacy surface/text colours; classify other legacy
+# colours once. Never modify image data or text content.
+LEGACY_NEUTRALS = {
+    "#1B1B1B": "end", "#F3EFF1": "bg", "#FCFAFB": "panel",
+    "#C5BFC1": "muted", "#2D2B29": "panel",
+    "#C0B9BE": "border", "#666369": "muted",
+}
+SECONDARY_HIGHLIGHTS = {
+    "#9DC6DA": "brand-mid", "#A9C991": "brand-soft", "#C39AF4": "brand",
+    "#386982": "brand-mid", "#47753E": "brand-soft", "#7953A6": "brand",
+    "#48713B": "brand-soft", "#376C85": "brand-mid", "#74539B": "brand",
+}
+
+def legacy_role(color, mode, project=False):
+    if color in LEGACY_NEUTRALS:
+        return LEGACY_NEUTRALS[color]
+    if project:
+        return "brand"
+    if color in SECONDARY_HIGHLIGHTS:
+        return SECONDARY_HIGHLIGHTS[color]
+    h, lightness, saturation = colorsys.rgb_to_hls(*(v / 255 for v in rgb(color)))
+    if saturation >= .18:
+        return "brand"
+    if mode == "dark":
+        return "panel" if lightness < .30 else "muted" if lightness < .78 else "fg"
+    return "fg" if lightness < .30 else "muted" if lightness < .65 else "panel"
+
+def recolor_svg(svg, palette, mode, project=False):
     mapping = DARK if mode == "dark" else LIGHT
     def tag_update(match):
         tag = match[0]
@@ -135,9 +170,7 @@ def recolor_svg(svg, palette, mode):
             attr, old = m.groups()
             role = marked.get(attr)
             if role is None:
-                role = mapping.get(old.upper())
-                if role is None:
-                    return m[0]
+                role = mapping.get(old.upper()) or legacy_role(old.upper(), mode, project)
                 additions.append(f' data-theme-{attr}="{role}"')
             return f'{attr}="{palette[role]}"'
         tag = COLOR_ATTR.sub(update_color, tag)
@@ -153,7 +186,7 @@ def recolor_svg(svg, palette, mode):
 def render_readme(readme, themes):
     """Update only theme-controlled image URLs, not prose or hyperlink targets."""
     dark = themes["dark"]
-    revision = hashlib.sha256(json.dumps(themes, sort_keys=True).encode()).hexdigest()[:12]
+    revision = hashlib.sha256(("full-theme-v2:" + json.dumps(themes, sort_keys=True)).encode()).hexdigest()[:12]
     def update_tag(match):
         tag = match[0]
         mode = "light" if 'prefers-color-scheme: light' in tag else "dark"
@@ -161,6 +194,8 @@ def render_readme(readme, themes):
         def update_url(m):
             attr, raw = m.groups()
             url = html.unescape(raw)
+            if url.startswith("./assets/") and urlsplit(url).path.endswith(".svg"):
+                url = RAW_PREFIX + url[len("./assets/"):]
             u = urlsplit(url)
             q = dict(parse_qsl(u.query, keep_blank_values=True))
             if u.netloc == "img.shields.io" and u.path.startswith("/badge/") and q.get("style") == "for-the-badge":
@@ -199,7 +234,7 @@ def sync(root, css):
     updates = {}
     for path in sorted(set(managed_assets(root))):
         mode = "light" if path.stem.endswith("-light") else "dark"
-        updates[path] = recolor_svg(path.read_text(encoding="utf-8"), themes[mode], mode)
+        updates[path] = recolor_svg(path.read_text(encoding="utf-8"), themes[mode], mode, project=path.name.startswith("project-"))
     readme = root / "README.md"
     updates[readme] = render_readme(readme.read_text(encoding="utf-8"), themes)
     updates[root / "assets" / "portfolio-theme.json"] = json.dumps({"source": SOURCE, "themes": themes}, indent=2, sort_keys=True) + "\n"

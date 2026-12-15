@@ -34,15 +34,31 @@ class ThemeTests(unittest.TestCase):
         self.assertEqual(t["dark"]["bg"], "#262626")
         self.assertEqual(t["dark"]["border"], "#606060")
 
-    def test_repeat_sync_preserves_client_color_and_image(self):
+    def test_repeat_sync_updates_all_colors_and_preserves_image(self):
         t = parse_theme(CSS)["dark"]
         a = recolor_svg(SVG, t, "dark")
         self.assertIn('data-theme-fill="bg"', a)
-        self.assertIn('fill="#A9C991"', a)
+        self.assertIn('fill="' + t["brand-soft"] + '"', a)
         self.assertIn('data:image/png;base64,AAAA', a)
         self.assertEqual(a, recolor_svg(a, t, "dark"))
         b = recolor_svg(a, {**t, "brand": "#FF0055"}, "dark")
         self.assertIn('stroke="#FF0055"', b)
+
+    def test_light_override_and_project_accent(self):
+        t = parse_theme(CSS + ":root:not(.dark) { --primary: #AA0022; --background: #FAFAFA; }")
+        self.assertEqual(t["light"]["brand"], "#AA0022")
+        self.assertEqual(t["light"]["bg"], "#FAFAFA")
+        self.assertNotEqual(t["dark"]["brand"], "#AA0022")
+        svg = recolor_svg(SVG, t["dark"], "dark", project=True)
+        self.assertNotIn("#A9C991", svg)
+        self.assertIn('fill="' + t["dark"]["brand"] + '"', svg)
+        self.assertEqual(svg, recolor_svg(svg, t["dark"], "dark", project=True))
+
+    def test_relative_icon_cache_key(self):
+        t = parse_theme(CSS)
+        updated = render_readme('<img src="./assets/icons/code.svg">', t)
+        self.assertIn("raw.githubusercontent.com/NotDimension/NotDimension/main/assets/icons/code.svg?v=", updated)
+        self.assertEqual(updated, render_readme(updated, t))
 
     def test_theme_url_changes_only_images(self):
         t = parse_theme(CSS)

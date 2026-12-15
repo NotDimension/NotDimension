@@ -61,7 +61,7 @@ Four projects that show the range of my work, from interactive interfaces to rea
 <tr>
 <td width="50%" valign="top">
 <a href="https://notdimension.xyz/"><img src="https://raw.githubusercontent.com/NotDimension/NotDimension/main/assets/project-personal.svg?v=91ada9cb8873" width="420" alt="NotDimension: Personal portfolio"></a><br>
-A personal identity and professional showcase with amber lighting, marble textures and interactive character viewers.
+A personal identity and professional showcase with theme-aware lighting, marble textures and interactive character viewers.
 <br><br>
 <img src="./assets/icons/features-aligned.svg" width="14" height="14" alt=""> <b>Technical highlights</b>: Discord profile caching, animated entry, music controls, theme switching and a GitHub contribution calendar.
 <br>
