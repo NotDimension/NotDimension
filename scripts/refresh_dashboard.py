@@ -66,7 +66,7 @@ def render_heatmap(svg, payload, today, mode):
         x = 46 + (i // 7) * 19
         y = 542 + (i % 7) * 15
         label = escape(f"{day.isoformat()}: {count} contributions")
-        squares.append(f'<rect x="{x}" y="{y}" width="15" height="12" rx="2" fill="{palette[level]}"><title>{label}</title></rect>')
+        squares.append(f'<rect x="{x}" y="{y}" width="15" height="12" rx="2" fill="{palette[level]}" data-theme-fill="heat{level}"><title>{label}</title></rect>')
     replacement = '<g id="heatmap">' + "".join(squares) + '</g>'
     svg, n = re.subn(r'<g id="heatmap">[\s\S]*?</g>', lambda _: replacement, svg)
     if n != 1:

@@ -34,3 +34,12 @@ The validation workflow runs the unit tests and checks README image references. 
 ## Licence
 
 The original Python code in `scripts/` and `tests/` is available under the [MIT licence](../LICENSE-TOOLS). Artwork, avatars, branding, personal information and other third-party material are excluded. Review the configured account names and user IDs before adapting the tools for another profile.
+
+
+## Portfolio theme synchronisation
+
+The public main portfolio stylesheet at `NotDimension/NotDimension.github.io/src/index.css` is the colour source for this profile. The refresh workflow checks it every hour, and also runs after changes to the synchronisation script. Native GitHub page colours remain controlled by GitHub.
+
+The synchroniser reads the light and dark theme tokens, converts supported CSS colour values to hex, updates tagged SVG colour attributes, adjusts social badge and streak image colours, and refreshes the contribution heatmap palette. Client-specific accents and embedded avatar data are preserved. The managed palette is recorded in `assets/portfolio-theme.json` and image cache keys change only when the palette changes.
+
+To preview a theme locally, run `python scripts/sync_portfolio_theme.py --css /path/to/index.css`. The command updates profile assets in the current checkout. Unsupported or invalid theme declarations abort before changing the theme assets. No private token or write access to the portfolio repository is required.
